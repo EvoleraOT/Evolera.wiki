@@ -27,7 +27,7 @@
 
 # Most Popular Events
 
-### Open battle
+### Open Battle
 ### Zombie Event
-### LMS
+### Last Man Standing
 ### 2vs2 - 3vs3 - 5vs5
